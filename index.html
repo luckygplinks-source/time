@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Device Time</title>
+  <style>
+    body {
+      font-family: Arial;
+      text-align: center;
+      margin-top: 100px;
+      background: #111;
+      color: #0f0;
+    }
+    #clock {
+      font-size: 50px;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Your Device Time</h1>
+  <div id="clock"></div>
+
+  <script>
+    function updateTime() {
+      const now = new Date(); // 👈 gets system time
+      document.getElementById("clock").innerText = now.toLocaleTimeString();
+    }
+
+    setInterval(updateTime, 1000); // update every second
+    updateTime(); // initial call
+  </script>
+
+</body>
+</html>
